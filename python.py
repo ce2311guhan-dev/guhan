@@ -1,0 +1,8 @@
+a=input(int("Enter First Number"))
+print(a)
+b=input(int("Enter Second Number"))
+print(b)
+c=input(int("Enter Third Number"))
+print(a)
+total=(a+b+c)
+print(total)
